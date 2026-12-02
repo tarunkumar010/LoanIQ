@@ -1,0 +1,12 @@
+{
+    "dataset": "Kaggle Give Me Some Credit",
+    "records_after_deduplication": 149391,
+    "target": "SeriousDlqin2yrs",
+    "selected_model": "Random Forest",
+    "selection_basis": "Higher F1-score and ROC-AUC",
+    "accuracy": 0.8474848555841895,
+    "precision": 0.25680563487530933,
+    "recall": 0.6738261738261738,
+    "f1_score": 0.371881461061337,
+    "roc_auc": 0.8530094578091134
+}
